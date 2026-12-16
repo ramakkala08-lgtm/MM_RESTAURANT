@@ -299,16 +299,117 @@ const PHOTOS = {
 // Optional: real photos for the 8 floating hero dishes, in order, e.g. HERO[0]="https://images.unsplash.com/...?w=600"
 const HERO=[U("1631515243349-e0cb75fb8d3a"),U("1727280376746-b89107a5b0df"),U("1697155836250-e3ba3a24fbd5"),U("1567529854970-ce2c4207e242"),U("1657205937641-01d8c906274f"),U("1601050690597-df0568f70950"),U("1772730064951-89b427965dbc"),U("1589302168068-964664d93dc0")];
 const MENU={
-"Non-Veg Biryani":[["Single Chicken Biryani",99,0,"🍛"],["Full Chicken Biryani",129,0,"🍛"],["Fry Piece Chicken Biryani",150,0,"🍗"],["Family Pack Chicken Biryani",449,0,"🍛"],["Jumbo Pack Chicken Biryani",699,0,"🍛"],["Mutton Biryani",220,0,"🍛"],["Family Pack Mutton Biryani",599,0,"🍛"],["Fish Biryani",200,0,"🐟"],["Egg Biryani",150,0,"🥚"],["MM Special Biryani",220,0,"⭐"]],
-"Veg Biryani & Rice":[["Veg Biryani",129,1,"🍛"],["Paneer Biryani",160,1,"🧀"],["Special Paneer Biryani",180,1,"🧀"],["Special Veg Biryani",149,1,"🥦"],["Kaju Paneer Biryani",220,1,"🧀"],["Plain White Rice",60,1,"🍚"],["Plain Biryani Rice",100,1,"🍚"]],
-"Non-Veg Snacks":[["Chicken Manchurian",220,0,"🍗"],["Chicken 65",220,0,"🍗"],["Chilli Chicken",220,0,"🌶️"],["Chicken Majestic",220,0,"🍗"],["Chicken 555",220,0,"🍗"],["Chicken 78",210,0,"🍗"],["Chicken Drumstick",220,0,"🍗"],["Chicken Lollipop",220,0,"🍗"],["Chicken Roast",199,0,"🍗"],["Chicken Fry",199,0,"🍗"],["Paper Chicken",220,0,"🍗"],["Caju Chicken",250,0,"🍗"],["Chicken Wings Fry",160,0,"🍗"],["Mutton Fry",250,0,"🥩"],["Paper Mutton",250,0,"🥩"],["Fish Roast",230,0,"🐟"],["Fish Fry",220,0,"🐟"],["Chicken Pakodi",200,0,"🍗"],["Egg Manchurian",160,0,"🥚"],["Egg 65",160,0,"🥚"]],
-"Veg Snacks":[["Veg Manchurian",110,1,"🥦"],["Corn Fry",90,1,"🌽"],["Corn Roast",100,1,"🌽"],["Crispy Corn",100,1,"🌽"],["Paneer Manchurian",180,1,"🧀"],["Paneer 65",190,1,"🧀"],["Chilli Paneer",200,1,"🌶️"]],
-"Non-Veg Curries":[["Chicken Curry",200,0,"🍲"],["Butter Chicken",220,0,"🍗"],["Afghani Chicken",230,0,"🍗"],["Telangana Chicken",210,0,"🍲"],["Kolhapuri Chicken",220,0,"🍲"],["MM Special Chicken",230,0,"🍗"],["Ginger Chicken",210,0,"🍗"],["Chicken Masala",210,0,"🍲"],["Chicken Mughlai",220,0,"🍲"],["Kaju Chicken",250,0,"🍗"],["Mutton Curry",250,0,"🥘"],["MM Special Curry",270,0,"🥘"],["Mutton Kolhapuri",250,0,"🥘"],["Mutton Afghani",250,0,"🥘"],["Ginger Mutton",250,0,"🥘"],["Fish Curry",260,0,"🐟"],["Fish Kolhapuri",280,0,"🐟"]],
-"Veg Curries":[["Paneer Curry",170,1,"🧀"],["Paneer Butter Masala",180,1,"🧀"],["Paneer Chatpata",170,1,"🧀"],["Kadai Veg",120,1,"🥕"],["Tomato Curry",100,1,"🍅"],["Dal Fry",110,1,"🍲"],["Dal Tadka",120,1,"🍲"],["Kaju Paneer",220,1,"🧀"],["Veg Maharani",130,1,"🥘"]],
-"Egg Curries":[["Egg Curry",150,0,"🥚"],["Egg Bhurji",99,0,"🍳"],["Egg Masala",130,0,"🥚"],["Egg Keema",150,0,"🍳"]],
-"Fried Rice":[["Chicken Fried Rice",140,0,"🍚"],["Egg Fried Rice",120,0,"🍚"],["Jeera Rice",100,1,"🍚"]],
-"Breads":[["Roti",15,1,"🫓"],["Pulka",15,1,"🫓"],["Chapathi",15,1,"🫓"],["Plain Naan",25,1,"🫓"],["Butter Roti",20,1,"🫓"],["Butter Naan",30,1,"🫓"],["Garlic Naan",35,1,"🫓"],["Leg Kabab",150,0,"🍢"]],
-"Curd & Salads":[["Onion Raita",15,1,"🥛"],["Plain Curd",20,1,"🥛"],["Lassi",45,1,"🥛"],["MM Special Curd Rice",99,1,"🍚"],["Onion Salad",15,1,"🧅"],["Green Salad",40,1,"🥗"]]
+"Non-Veg Biryani":[
+["Single Chicken Biryani",100,0,"🍛"],
+["Full Chicken Biryani",150,0,"🍛"],
+["Fry Piece Chicken Biryani",170,0,"🍗"],
+["Family Pack Chicken Biryani",500,0,"🍛"],
+["Jumbo Pack Chicken Biryani",800,0,"🍛"],
+["Mutton Biryani",220,0,"🍛"],
+["Family Pack Mutton Biryani",599,0,"🍛"],
+["Fish Biryani",220,0,"🐟"],
+["Egg Biryani",150,0,"🥚"],
+["MM Special Biryani",250,0,"⭐"]
+],
+"Veg Biryani & Rice":[
+["Veg Biryani",129,1,"🍛"],
+["Paneer Biryani",170,1,"🧀"],
+["Special Paneer Biryani",200,1,"🧀"],
+["Special Veg Biryani",149,1,"🥦"],
+["Kaju Paneer Biryani",220,1,"🧀"],
+["Plain White Rice",60,1,"🍚"],
+["Plain Biryani Rice",100,1,"🍚"]
+],
+"Non-Veg Snacks":[
+["Chicken Manchurian",220,0,"🍗"],
+["Chicken 65",220,0,"🍗"],
+["Chilli Chicken",230,0,"🌶️"],
+["Chicken Majestic",230,0,"🍗"],
+["Chicken 555",230,0,"🍗"],
+["Chicken 78",220,0,"🍗"],
+["Chicken Drumstick",230,0,"🍗"],
+["Chicken Lollipop",240,0,"🍗"],
+["Chicken Roast",199,0,"🍗"],
+["Chicken Fry",220,0,"🍗"],
+["Paper Chicken",230,0,"🍗"],
+["Caju Chicken",240,0,"🍗"],
+["Chicken Wings Fry",160,0,"🍗"],
+["Mutton Fry",250,0,"🥩"],
+["Paper Mutton",250,0,"🥩"],
+["Fish Roast",220,0,"🐟"],
+["Fish Fry",220,0,"🐟"],
+["Chicken Pakodi",220,0,"🍗"],
+["Egg Manchurian",150,0,"🥚"],
+["Egg 65",160,0,"🥚"]
+],
+"Veg Snacks":[
+["Veg Manchurian",110,1,"🥦"],
+["Corn Fry",90,1,"🌽"],
+["Corn Roast",100,1,"🌽"],
+["Crispy Corn",100,1,"🌽"],
+["Paneer Manchurian",180,1,"🧀"],
+["Paneer 65",190,1,"🧀"],
+["Chilli Paneer",190,1,"🌶️"]
+],
+"Non-Veg Curries":[
+["Chicken Curry",200,0,"🍲"],
+["Butter Chicken",210,0,"🍗"],
+["Afghani Chicken",230,0,"🍗"],
+["Telangana Chicken",210,0,"🍲"],
+["Kolhapuri Chicken",220,0,"🍲"],
+["MM Special Chicken",230,0,"🍗"],
+["Ginger Chicken",210,0,"🍗"],
+["Chicken Masala",210,0,"🍲"],
+["Chicken Mughlai",220,0,"🍲"],
+["Kaju Chicken",240,0,"🍗"],
+["Mutton Curry",250,0,"🥘"],
+["MM Special Curry",270,0,"🥘"],
+["Mutton Kolhapuri",250,0,"🥘"],
+["Mutton Afghani",250,0,"🥘"],
+["Ginger Mutton",250,0,"🥘"],
+["Fish Curry",220,0,"🐟"],
+["Fish Kolhapuri",280,0,"🐟"]
+],
+"Veg Curries":[
+["Paneer Curry",170,1,"🧀"],
+["Paneer Butter Masala",180,1,"🧀"],
+["Paneer Chatpata",180,1,"🧀"],
+["Kadai Veg",120,1,"🥕"],
+["Tomato Curry",100,1,"🍅"],
+["Dal Fry",120,1,"🍲"],
+["Dal Tadka",120,1,"🍲"],
+["Kaju Paneer",220,1,"🧀"],
+["Veg Maharani",130,1,"🥘"]
+],
+"Egg Curries":[
+["Egg Curry",150,0,"🥚"],
+["Egg Bhurji",110,0,"🍳"],
+["Egg Masala",150,0,"🥚"],
+["Egg Keema",140,0,"🍳"]
+],
+"Fried Rice":[
+["Chicken Fried Rice",150,0,"🍚"],
+["Egg Fried Rice",120,0,"🍚"],
+["Jeera Rice",100,1,"🍚"]
+],
+"Breads":[
+["Roti",15,1,"🫓"],
+["Pulka",15,1,"🫓"],
+["Chapathi",15,1,"🫓"],
+["Plain Naan",25,1,"🫓"],
+["Butter Roti",20,1,"🫓"],
+["Butter Naan",30,1,"🫓"],
+["Garlic Naan",35,1,"🫓"],
+["Leg Kabab",150,0,"🍢"]
+],
+"Curd & Salads":[
+["Onion Raita",15,1,"🥛"],
+["Plain Curd",20,1,"🥛"],
+["Lassi",45,1,"🥛"],
+["MM Special Curd Rice",99,1,"🍚"],
+["Onion Salad",15,1,"🧅"],
+["Green Salad",40,1,"🥗"]
+]
 };
 const cart=new Map(), $=id=>document.getElementById(id);
 let cur=Object.keys(MENU)[0];
