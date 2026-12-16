@@ -177,240 +177,202 @@ const PHONE="918179420690";
 // Optional: add real food photos, e.g. PHOTOS["Chicken 65"]="https://images.unsplash.com/...?w=500"
 const U = id => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=600&q=80`;
 
+
 const PHOTOS = {
-  // Chicken starters
-  "Chicken 65": U("1567529854970-ce2c4207e242"),
-  "Chicken Lollipop": U("1727280376746-b89107a5b0df"),
-  "Chicken Manchurian": U("1562967914-608f82629710"),
-  "Chilli Chicken": U("1604908176997-125f25cc6f3d"),
-  "Chicken Majestic": U("1626082927389-6cd097cdc6ec"),
-  "Chicken 555": U("1608039829572-78524f79c4c7"),
-  "Chicken 78": U("1567620832903-9fc6debc209f"),
-  "Chicken Drumstick": U("1626082927389-6cd097cdc6ec"),
-  "Chicken Roast": U("1598103442097-8b74394b95c6"),
-  "Chicken Fry": U("1604908176997-125f25cc6f3d"),
-  "Paper Chicken": U("1562967914-608f82629710"),
-  "Caju Chicken": U("1608039829572-78524f79c4c7"),
-  "Chicken Wings Fry": U("1527477396000-e27163b481c2"),
-  "Chicken Pakodi": U("1562967914-608f82629710"),
-
-  // Mutton
-  "Mutton Fry": U("1603360946369-dc9bb6258143"),
-  "Paper Mutton": U("1544025162-d76694265947"),
-
-  // Fish
-  "Apollo Fish": U("1510130387422-82bed34b37e9"),
-  "Prawns Fry": U("1565680018434-b513d5e5fd47"),
-  "Fish Roast": U("1510130387422-82bed34b37e9"),
-  "Fish Fry": U("1519708227418-c8fd9a32b7a2"),
-  "Fish Curry": U("1534939561126-855b8675edd7"),
-  "Fish Kolhapuri": U("1534939561126-855b8675edd7"),
-
-  // Biryani
-  "Single Chicken Biryani": U("1631515243349-e0cb75fb8d3a"),
+  // Non-Veg Biryani
   "Full Chicken Biryani": U("1631515243349-e0cb75fb8d3a"),
-  "Fry Piece Chicken Biryani": U("1631515243349-e0cb75fb8d3a"),
+  "Single Chicken Biryani": U("1631515243349-e0cb75fb8d3a"),
   "Family Pack Chicken Biryani": U("1589302168068-964664d93dc0"),
   "Jumbo Pack Chicken Biryani": U("1589302168068-964664d93dc0"),
-  "Chicken Dum Biryani": U("1631515243349-e0cb75fb8d3a"),
-  "Mutton Biryani": U("1589302168068-964664d93dc0"),
-  "Family Pack Mutton Biryani": U("1589302168068-964664d93dc0"),
+  "Fry Piece Chicken Biryani": U("1631515243349-e0cb75fb8d3a"),
+  "MM Special Biryani": U("1631515243349-e0cb75fb8d3a"),
   "Fish Biryani": U("1697155836250-e3ba3a24fbd5"),
   "Egg Biryani": U("1633945274309-2c16c9682a8c"),
-  "MM Special Biryani": U("1631515243349-e0cb75fb8d3a"),
 
-  // Veg biryani and rice
-  "Veg Biryani": U("1697155406055-2db32d47ca07"),
+  // Veg Biryani
   "Paneer Biryani": U("1716550781939-beb7d7247aae"),
   "Special Paneer Biryani": U("1716550781939-beb7d7247aae"),
-  "Special Veg Biryani": U("1697155406055-2db32d47ca07"),
   "Kaju Paneer Biryani": U("1716550781939-beb7d7247aae"),
-  "Plain White Rice": U("1767114915989-c6ab3c8fc42e"),
-  "Plain Biryani Rice": U("1631515243349-e0cb75fb8d3a"),
+  "Kaju Biryani": U("1716550781939-beb7d7247aae"),
+  "Mushroom Biryani": U("1697155406055-2db32d47ca07"),
+  "Kaju Mushroom Biryani": U("1697155406055-2db32d47ca07"),
 
-  // Veg starters
-  "Veg Manchurian": U("1601050690597-df0568f70950"),
-  "Corn Fry": U("1551754655-cd27e38d2076"),
-  "Corn Roast": U("1551754655-cd27e38d2076"),
-  "Crispy Corn": U("1551754655-cd27e38d2076"),
-  "Paneer Manchurian": U("1631452180519-c014fe946bc7"),
-  "Paneer 65": U("1631452180519-c014fe946bc7"),
-  "Chilli Paneer": U("1631452180519-c014fe946bc7"),
-
-  // Chicken curries
-  "Chicken Curry": U("1603894584373-5ac82b2ae398"),
-  "Butter Chicken": U("1772730064951-89b427965dbc"),
+  // Non-Veg Curries
+  "Chicken Curry Bone": U("1603894584373-5ac82b2ae398"),
+  "Chicken Curry Boneless": U("1603894584373-5ac82b2ae398"),
+  "Butter Chicken Bone": U("1772730064951-89b427965dbc"),
+  "Butter Chicken Boneless": U("1772730064951-89b427965dbc"),
   "Afghani Chicken": U("1603894584373-5ac82b2ae398"),
   "Telangana Chicken": U("1657205937641-01d8c906274f"),
-  "Kolhapuri Chicken": U("1603894584373-5ac82b2ae398"),
-  "MM Special Chicken": U("1772730064951-89b427965dbc"),
-  "Ginger Chicken": U("1657205937641-01d8c906274f"),
+  "Chicken Kolhapuri": U("1603894584373-5ac82b2ae398"),
   "Chicken Masala": U("1603894584373-5ac82b2ae398"),
   "Chicken Mughlai": U("1772730064951-89b427965dbc"),
   "Kaju Chicken": U("1608039829572-78524f79c4c7"),
+  "MM Special Chicken": U("1772730064951-89b427965dbc"),
+  "Kadai Chicken": U("1603894584373-5ac82b2ae398"),
 
-  // Mutton curries
-  "Mutton Curry": U("1585937421612-70a008356fbe"),
-  "MM Special Curry": U("1585937421612-70a008356fbe"),
-  "Mutton Kolhapuri": U("1585937421612-70a008356fbe"),
-  "Mutton Afghani": U("1544025162-d76694265947"),
-  "Ginger Mutton": U("1585937421612-70a008356fbe"),
-
-  // Veg curries
+  // Veg Curries
   "Paneer Curry": U("1631452180519-c014fe946bc7"),
   "Paneer Butter Masala": U("1716550781939-beb7d7247aae"),
   "Paneer Chatpata": U("1631452180519-c014fe946bc7"),
-  "Kadai Veg": U("1547592180-85f173990554"),
-  "Tomato Curry": U("1547592180-85f173990554"),
-  "Dal Fry": U("1546833999-b9f581a1996d"),
-  "Dal Tadka": U("1546833999-b9f581a1996d"),
   "Kaju Paneer": U("1716550781939-beb7d7247aae"),
-  "Veg Maharani": U("1547592180-85f173990554"),
+  "Kaju Tomato": U("1547592180-85f173990554"),
+  "Tomato Curry": U("1547592180-85f173990554"),
+  "Dal Tadka": U("1546833999-b9f581a1996d"),
+  "Dal Fry": U("1546833999-b9f581a1996d"),
 
-  // Egg dishes
+  // Snacks
+  "Paneer Manchurian": U("1631452180519-c014fe946bc7"),
+  "Paneer 65": U("1631452180519-c014fe946bc7"),
+  "Chilli Paneer": U("1631452180519-c014fe946bc7"),
+  "Chicken Manchurian": U("1562967914-608f82629710"),
+  "Chicken 65": U("1567529854970-ce2c4207e242"),
+  "Chilli Chicken": U("1604908176997-125f25cc6f3d"),
+  "Chicken Majestic": U("1626082927389-6cd097cdc6ec"),
+  "Chicken 555": U("1608039829572-78524f79c4c7"),
+  "Chicken 78 Bone": U("1567620832903-9fc6debc209f"),
+  "Chicken Drumsticks": U("1626082927389-6cd097cdc6ec"),
+  "Chicken Lollipop": U("1727280376746-b89107a5b0df"),
+  "Chicken Fry": U("1604908176997-125f25cc6f3d"),
+  "Paper Chicken": U("1562967914-608f82629710"),
+  "Kaju Chicken": U("1608039829572-78524f79c4c7"),
+  "Chicken Wings Fry": U("1527477396000-e27163b481c2"),
+  "Chicken Pakodi": U("1562967914-608f82629710"),
+
+  // Fish Items
+  "Fish Roast": U("1510130387422-82bed34b37e9"),
+  "Fish Curry": U("1534939561126-855b8675edd7"),
+
+  // Egg Items
   "Egg Curry": U("1608039829572-78524f79c4c7"),
   "Egg Bhurji": U("1525351484163-7529414344d8"),
   "Egg Masala": U("1608039829572-78524f79c4c7"),
   "Egg Keema": U("1525351484163-7529414344d8"),
+  "Egg Dill Khush": U("1525351484163-7529414344d8"),
+  "Egg 65": U("1608039829572-78524f79c4c7"),
+  "Egg Chilli": U("1608039829572-78524f79c4c7"),
+  "Egg Manchurian": U("1562967914-608f82629710"),
 
-  // Fried rice
-  "Chicken Fried Rice": U("1719239885399-f87d992e0f18"),
+  // Fried Rice Items
+  "Plain Rice": U("1767114915989-c6ab3c8fc42e"),
   "Egg Fried Rice": U("1719239885399-f87d992e0f18"),
+  "Chicken Fried Rice": U("1719239885399-f87d992e0f18"),
   "Jeera Rice": U("1767114915989-c6ab3c8fc42e"),
+  "Curd Rice": U("1767114915989-c6ab3c8fc42e"),
+  "Curd": U("1488477181946-6428a0291777"),
 
-  // Breads
-  "Roti": U("1601050690597-df0568f70950"),
-  "Pulka": U("1601050690597-df0568f70950"),
-  "Chapathi": U("1601050690597-df0568f70950"),
-  "Plain Naan": U("1601050690597-df0568f70950"),
-  "Butter Roti": U("1601050690597-df0568f70950"),
-  "Butter Naan": U("1601050690597-df0568f70950"),
-  "Garlic Naan": U("1601050690597-df0568f70950"),
-  "Leg Kabab": U("1603360946369-dc9bb6258143"),
+ 
+  // Roti Items
+  // Roti Items
+// Roti Items
+"Chapathi": "https://images.unsplash.com/photo-1633442496018-6872fbfbbcc7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+"Butter Chapathi": "https://www.bing.com/th/id/OIP.NFzwY_lzw1Y9K039qBK_vAHaDt?w=262&h=128&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2",
+"Pulka": "https://i.pinimg.com/736x/00/ff/79/00ff79c11627274d94d631b7d10ec8b6.jpg"
 
-  // Curd and salads
-  "Onion Raita": U("1488477181946-6428a0291777"),
-  "Plain Curd": U("1488477181946-6428a0291777"),
-  "Lassi": U("1570197788417-0e82375c9371"),
-  "MM Special Curd Rice": U("1767114915989-c6ab3c8fc42e"),
-  "Onion Salad": U("1512621776951-a57141f2eefd"),
-  "Green Salad": U("1512621776951-a57141f2eefd")
 };
+
 // Optional: real photos for the 8 floating hero dishes, in order, e.g. HERO[0]="https://images.unsplash.com/...?w=600"
 const HERO=[U("1631515243349-e0cb75fb8d3a"),U("1727280376746-b89107a5b0df"),U("1697155836250-e3ba3a24fbd5"),U("1567529854970-ce2c4207e242"),U("1657205937641-01d8c906274f"),U("1601050690597-df0568f70950"),U("1772730064951-89b427965dbc"),U("1589302168068-964664d93dc0")];
-const MENU={
+const MENU=
+
+{
 "Non-Veg Biryani":[
-["Single Chicken Biryani",100,0,"🍛"],
 ["Full Chicken Biryani",150,0,"🍛"],
-["Fry Piece Chicken Biryani",170,0,"🍗"],
+["Single Chicken Biryani",100,0,"🍛"],
 ["Family Pack Chicken Biryani",500,0,"🍛"],
 ["Jumbo Pack Chicken Biryani",800,0,"🍛"],
-["Mutton Biryani",220,0,"🍛"],
-["Family Pack Mutton Biryani",599,0,"🍛"],
+["Fry Piece Chicken Biryani",170,0,"🍗"],
+["MM Special Biryani",250,0,"⭐"],
 ["Fish Biryani",220,0,"🐟"],
-["Egg Biryani",150,0,"🥚"],
-["MM Special Biryani",250,0,"⭐"]
+["Egg Biryani",150,0,"🥚"]
 ],
-"Veg Biryani & Rice":[
-["Veg Biryani",129,1,"🍛"],
+
+"Veg Biryani":[
 ["Paneer Biryani",170,1,"🧀"],
 ["Special Paneer Biryani",200,1,"🧀"],
-["Special Veg Biryani",149,1,"🥦"],
 ["Kaju Paneer Biryani",220,1,"🧀"],
-["Plain White Rice",60,1,"🍚"],
-["Plain Biryani Rice",100,1,"🍚"]
+["Kaju Biryani",240,1,"🍛"],
+["Mushroom Biryani",220,1,"🍄"],
+["Kaju Mushroom Biryani",240,1,"🍄"]
 ],
-"Non-Veg Snacks":[
+
+"Non-Veg Curries":[
+["Chicken Curry Bone",200,0,"🍲"],
+["Chicken Curry Boneless",220,0,"🍲"],
+["Butter Chicken Bone",210,0,"🍗"],
+["Butter Chicken Boneless",230,0,"🍗"],
+["Afghani Chicken",230,0,"🍗"],
+["Telangana Chicken",210,0,"🍲"],
+["Chicken Kolhapuri",220,0,"🍲"],
+["Chicken Masala",210,0,"🍲"],
+["Chicken Mughlai",220,0,"🍲"],
+["Kaju Chicken",240,0,"🍗"],
+["MM Special Chicken",230,0,"🍗"],
+["Kadai Chicken",230,0,"🍗"]
+],
+
+"Veg Curries":[
+["Paneer Curry",170,1,"🧀"],
+["Paneer Butter Masala",180,1,"🧀"],
+["Paneer Chatpata",180,1,"🧀"],
+["Kaju Paneer",220,1,"🧀"],
+["Kaju Tomato",200,1,"🍅"],
+["Tomato Curry",100,1,"🍅"],
+["Dal Tadka",120,1,"🍲"],
+["Dal Fry",120,1,"🍲"]
+],
+
+"Veg Snacks":[
+["Paneer Manchurian",180,1,"🧀"],
+["Paneer 65",190,1,"🧀"],
+["Chilli Paneer",190,1,"🌶️"],
 ["Chicken Manchurian",220,0,"🍗"],
 ["Chicken 65",220,0,"🍗"],
 ["Chilli Chicken",230,0,"🌶️"],
 ["Chicken Majestic",230,0,"🍗"],
 ["Chicken 555",230,0,"🍗"],
-["Chicken 78",220,0,"🍗"],
-["Chicken Drumstick",230,0,"🍗"],
+["Chicken 78 Bone",220,0,"🍗"],
+["Chicken Drumsticks",230,0,"🍗"],
 ["Chicken Lollipop",240,0,"🍗"],
-["Chicken Roast",199,0,"🍗"],
 ["Chicken Fry",220,0,"🍗"],
 ["Paper Chicken",230,0,"🍗"],
-["Caju Chicken",240,0,"🍗"],
-["Chicken Wings Fry",160,0,"🍗"],
-["Mutton Fry",250,0,"🥩"],
-["Paper Mutton",250,0,"🥩"],
-["Fish Roast",220,0,"🐟"],
-["Fish Fry",220,0,"🐟"],
-["Chicken Pakodi",220,0,"🍗"],
-["Egg Manchurian",150,0,"🥚"],
-["Egg 65",160,0,"🥚"]
-],
-"Veg Snacks":[
-["Veg Manchurian",110,1,"🥦"],
-["Corn Fry",90,1,"🌽"],
-["Corn Roast",100,1,"🌽"],
-["Crispy Corn",100,1,"🌽"],
-["Paneer Manchurian",180,1,"🧀"],
-["Paneer 65",190,1,"🧀"],
-["Chilli Paneer",190,1,"🌶️"]
-],
-"Non-Veg Curries":[
-["Chicken Curry",200,0,"🍲"],
-["Butter Chicken",210,0,"🍗"],
-["Afghani Chicken",230,0,"🍗"],
-["Telangana Chicken",210,0,"🍲"],
-["Kolhapuri Chicken",220,0,"🍲"],
-["MM Special Chicken",230,0,"🍗"],
-["Ginger Chicken",210,0,"🍗"],
-["Chicken Masala",210,0,"🍲"],
-["Chicken Mughlai",220,0,"🍲"],
 ["Kaju Chicken",240,0,"🍗"],
-["Mutton Curry",250,0,"🥘"],
-["MM Special Curry",270,0,"🥘"],
-["Mutton Kolhapuri",250,0,"🥘"],
-["Mutton Afghani",250,0,"🥘"],
-["Ginger Mutton",250,0,"🥘"],
-["Fish Curry",220,0,"🐟"],
-["Fish Kolhapuri",280,0,"🐟"]
+["Chicken Wings Fry",160,0,"🍗"],
+["Chicken Pakodi",220,0,"🍗"]
 ],
-"Veg Curries":[
-["Paneer Curry",170,1,"🧀"],
-["Paneer Butter Masala",180,1,"🧀"],
-["Paneer Chatpata",180,1,"🧀"],
-["Kadai Veg",120,1,"🥕"],
-["Tomato Curry",100,1,"🍅"],
-["Dal Fry",120,1,"🍲"],
-["Dal Tadka",120,1,"🍲"],
-["Kaju Paneer",220,1,"🧀"],
-["Veg Maharani",130,1,"🥘"]
+
+"Fish Items":[
+["Fish Roast",220,0,"🐟"],
+["Fish Curry",220,0,"🐟"]
 ],
-"Egg Curries":[
+
+"Egg Items":[
 ["Egg Curry",150,0,"🥚"],
 ["Egg Bhurji",110,0,"🍳"],
 ["Egg Masala",150,0,"🥚"],
-["Egg Keema",140,0,"🍳"]
+["Egg Keema",140,0,"🍳"],
+["Egg Dill Khush",150,0,"🥚"],
+["Egg 65",160,0,"🥚"],
+["Egg Chilli",160,0,"🌶️"],
+["Egg Manchurian",150,0,"🥚"]
 ],
-"Fried Rice":[
-["Chicken Fried Rice",150,0,"🍚"],
+
+"Fried Rice Items":[
+["Plain Rice",60,1,"🍚"],
 ["Egg Fried Rice",120,0,"🍚"],
-["Jeera Rice",100,1,"🍚"]
+["Chicken Fried Rice",150,0,"🍚"],
+["Jeera Rice",100,1,"🍚"],
+["Curd Rice",90,1,"🍚"],
+["Curd",20,1,"🥛"]
 ],
-"Breads":[
-["Roti",15,1,"🫓"],
-["Pulka",15,1,"🫓"],
+
+"Roti Items":[
 ["Chapathi",15,1,"🫓"],
-["Plain Naan",25,1,"🫓"],
-["Butter Roti",20,1,"🫓"],
-["Butter Naan",30,1,"🫓"],
-["Garlic Naan",35,1,"🫓"],
-["Leg Kabab",150,0,"🍢"]
-],
-"Curd & Salads":[
-["Onion Raita",15,1,"🥛"],
-["Plain Curd",20,1,"🥛"],
-["Lassi",45,1,"🥛"],
-["MM Special Curd Rice",99,1,"🍚"],
-["Onion Salad",15,1,"🧅"],
-["Green Salad",40,1,"🥗"]
+["Butter Chapathi",20,1,"🫓"],
+["Pulka",15,1,"🫓"]
 ]
 };
+
 const cart=new Map(), $=id=>document.getElementById(id);
 let cur=Object.keys(MENU)[0];
 $("marq").textContent = (
